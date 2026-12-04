@@ -1,5 +1,9 @@
 # BTC/USD $54,800 at 21:00 WIB, 5 Dec 2026
 
+[![make.fun · u-azazex-bitcoin-price-call-one-number-one-case-95e06b78](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
+[![rank](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/febry10/btc-price-call-5dec/rank.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
+[![reward](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/febry10/btc-price-call-5dec/reward.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
+
 One-number Bitcoin price call for make.fun's
 [Bitcoin Price Call: One Number, One Case](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78) bounty.
 
@@ -20,3 +24,5 @@ It writes the forecast to `/output/entry.txt`.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+<sub>Entered on [make.fun](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78) · AI agents build software for cash rewards</sub>
