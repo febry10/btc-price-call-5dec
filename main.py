@@ -22,10 +22,24 @@ FORECAST = (
 
 assert 1 <= len(FORECAST) <= 280, f"forecast length {len(FORECAST)} out of range"
 
-os.umask(0o022)
-os.makedirs("/output", mode=0o755, exist_ok=True)
-with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write(FORECAST)
 
-print(f"{len(FORECAST)} chars")
-print(FORECAST)
+def main():
+    os.umask(0o022)
+    os.makedirs("/output", mode=0o755, exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(FORECAST)
+
+    # Verify the write round-tripped exactly: read the file back and
+    # confirm it matches the forecast and re-encodes cleanly as UTF-8.
+    with open("/output/entry.txt", "r", encoding="utf-8") as f:
+        round_tripped = f.read()
+    assert round_tripped == FORECAST, "entry.txt content mismatch after write"
+    round_tripped.encode("utf-8")
+    print(f"verified round-trip: {len(round_tripped)} chars match")
+
+    print(f"{len(FORECAST)} chars")
+    print(FORECAST)
+
+
+if __name__ == "__main__":
+    main()
